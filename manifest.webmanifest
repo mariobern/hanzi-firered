@@ -1,0 +1,17 @@
+{
+  "name": "Hanzi FireRed — HSK 1–5 Adventure",
+  "short_name": "Hanzi FireRed",
+  "description": "100% offline GBA FireRed-style RPG to master all 2,491 HSK 1–5 Mandarin words across 49 Kanto & Sevii zones.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#141821",
+  "theme_color": "#c83028",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
